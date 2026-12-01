@@ -255,7 +255,7 @@ public class ScholarshipEligibility {
                 input.nextLine();
 
                  if (choice == 0) {
-                    System.out.println("\nExiting program. Thank you for using Fund My Campus! May the odds be in your favor!");
+                    System.out.println("\nExiting. . . Thank you for using Fund My Campus! May the odds be in your favor!");
                     break;
                 }
 
