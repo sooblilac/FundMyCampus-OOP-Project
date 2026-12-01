@@ -12,7 +12,7 @@ public class ScholarshipEligibility {
         System.out.println("====================================");
         System.out.println("         FUND MY CAMPUS");
         System.out.println("====================================");
-        System.out.println("Check your scholarship eligibility! ヾ(≧▽≦*)o");
+        System.out.println("Check your scholarship eligibility!");
         System.out.println();
 
         Student s = null;
@@ -52,8 +52,7 @@ public class ScholarshipEligibility {
 
                 input.nextLine();
 
-                s = new Student(
-                        studentName,
+                s = new Student(studentName,
                         studentGWA,
                         yearLevel,
                         programOfStudy,
@@ -157,7 +156,7 @@ public class ScholarshipEligibility {
 
        scholarships.add(
            new OFWScholarship(
-               "CMWSP",
+            "CMWSP",
                2.50,
                1,
                1,
@@ -222,9 +221,7 @@ public class ScholarshipEligibility {
            )
        );
 
-        /*
-         * EVALUATE ELIGIBILITY
-         */
+       /* Evaluating eligibility */
 
         List<Scholarship> eligibleScholarships = new ArrayList<>();
 
@@ -258,7 +255,7 @@ public class ScholarshipEligibility {
                 input.nextLine();
 
                  if (choice == 0) {
-                    System.out.println("\nExiting program. Thank you for using FundMyCampus! Good luck!");
+                    System.out.println("\nExiting program. Thank you for using Fund My Campus! May the odds be in your favor!");
                     break;
                 }
 
