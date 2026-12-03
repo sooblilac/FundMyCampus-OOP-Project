@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="25FfQpJrrmJv7--IwHNJ">
+    <mxGraphModel dx="920" dy="382" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="FpHqUzvSN_k16KgrZ8Ji-19" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Student" vertex="1">
+          <mxGeometry height="269" width="300" x="70" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="FpHqUzvSN_k16KgrZ8Ji-20" parent="FpHqUzvSN_k16KgrZ8Ji-19" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- studentName: String&lt;br&gt;&lt;div&gt;- studentGWA: double&lt;/div&gt;&lt;div&gt;- annualFamilyIncome: double&lt;/div&gt;&lt;div&gt;- yearLevel: int&lt;/div&gt;&lt;div&gt;- disciplinaryRecord: String&lt;/div&gt;&lt;div&gt;- disabilityStatus: char&lt;/div&gt;&lt;div&gt;- ethnicGroup: char&lt;/div&gt;&lt;div&gt;- programOfStudy: String&lt;/div&gt;&lt;div&gt;- parentStatus:char&lt;/div&gt;" vertex="1">
+          <mxGeometry height="126" width="255" x="10" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="FpHqUzvSN_k16KgrZ8Ji-16" edge="1" parent="FpHqUzvSN_k16KgrZ8Ji-19" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.48" y="14.36" as="geometry">
+            <Array as="points" />
+            <mxPoint y="160" as="sourcePoint" />
+            <mxPoint x="300" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f55durLt8Jmn8NNkR3rz-5" parent="FpHqUzvSN_k16KgrZ8Ji-19" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="+ Student(studentName: String, studentGWA: double,&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;yearLevel: int, programOfStudy: String,&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;annualFamilyIncome: double,&amp;nbsp;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp;disciplinaryRecord: String, disabilityStatus: char,&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;ethnicGroup: char,&amp;nbsp; parentStatus: char)&lt;div&gt;+&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;getStudentInformation(): String&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="91" width="291" x="9" y="169" as="geometry" />
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-23" edge="1" parent="1" source="f55durLt8Jmn8NNkR3rz-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="232.5" />
+            </Array>
+            <mxPoint x="370" y="232.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f55durLt8Jmn8NNkR3rz-16" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=30;" value="&lt;div&gt;≪&lt;span style=&quot;font-weight: 400;&quot;&gt;abstract&lt;/span&gt;≫&lt;/div&gt;Scholarship" vertex="1">
+          <mxGeometry height="154" width="320" x="480" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="f55durLt8Jmn8NNkR3rz-17" parent="f55durLt8Jmn8NNkR3rz-16" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- scholarshipName: String&lt;br&gt;&lt;div&gt;- scholarshipRequirements: List&amp;lt;String&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="36" width="285" x="10" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f55durLt8Jmn8NNkR3rz-18" edge="1" parent="f55durLt8Jmn8NNkR3rz-16" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.3875" y="14.36" as="geometry">
+            <Array as="points" />
+            <mxPoint y="70" as="sourcePoint" />
+            <mxPoint x="320" y="70.02" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f55durLt8Jmn8NNkR3rz-19" parent="f55durLt8Jmn8NNkR3rz-16" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="+ Scholarship(scholarshipName: String,&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;scholarshipRequirements:&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;List&amp;lt;String&amp;gt;)&lt;/span&gt;&lt;div&gt;+ displayRequirements(): void&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ evaluateEligibility(s: Student): boolean&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ toString():String&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72.5" width="312" x="7" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-27" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0;entryDx=0;entryDy=0;endArrow=block;endFill=0;">
+          <mxGeometry relative="1" x="0.1335" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="990" />
+              <mxPoint x="840" y="990" />
+              <mxPoint x="840" y="234" />
+            </Array>
+            <mxPoint x="800" y="972" as="sourcePoint" />
+            <mxPoint x="800" y="234" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R2gFg2ZuJ51omfFMjGDk-6" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="SocioeconomicScholarship" vertex="1">
+          <mxGeometry height="160" width="320" x="480" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="R2gFg2ZuJ51omfFMjGDk-7" parent="R2gFg2ZuJ51omfFMjGDk-6" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- requiredGWA: double&lt;br&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;- minYearLevel: int&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;- maxYearLevel: int&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;- maxIncome: double&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="290" x="5" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="R2gFg2ZuJ51omfFMjGDk-9" parent="R2gFg2ZuJ51omfFMjGDk-6" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="+ SocioecnomicScholarship(scholarshipName: String,&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; requiredGWA:&lt;span style=&quot;background-color: transparent;&quot;&gt; double, minYearLevel: int,&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; maxYearLevel: int,&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt; requirements: &lt;/span&gt;List&amp;lt;String&amp;gt;)&lt;div&gt;+ evaluateEligibility(Student): boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78" width="300" x="5" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="seekj2DgPlsCHOhJK9V6-8" edge="1" parent="R2gFg2ZuJ51omfFMjGDk-6" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.3497" y="14.36" as="geometry">
+            <Array as="points" />
+            <mxPoint y="90" as="sourcePoint" />
+            <mxPoint x="320" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-21" edge="1" parent="1" source="GbZNqURi1wDdSfNzzCHs-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="FpHqUzvSN_k16KgrZ8Ji-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-22" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=1;dashed=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" x="-0.2172" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="67.5" />
+              <mxPoint x="10" y="67.5" />
+              <mxPoint x="10" y="986.5" />
+            </Array>
+            <mxPoint x="70" y="50" as="sourcePoint" />
+            <mxPoint x="480" y="986.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-26" edge="1" parent="1" source="GbZNqURi1wDdSfNzzCHs-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="f55durLt8Jmn8NNkR3rz-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="ScholarshipEligibility" vertex="1">
+          <mxGeometry height="70" width="300" x="70" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-4" parent="GbZNqURi1wDdSfNzzCHs-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;u&gt;+ main(String[]): void&lt;/u&gt;" vertex="1">
+          <mxGeometry height="36" width="285" x="5" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-7" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=36;" value="&lt;div&gt;≪&lt;span style=&quot;font-weight: normal;&quot;&gt;utility&lt;/span&gt;≫&lt;/div&gt;ScholarshipData" vertex="1">
+          <mxGeometry height="291" width="300" x="70" y="455.5" as="geometry" />
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-8" parent="GbZNqURi1wDdSfNzzCHs-7" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;u&gt;+ getJLSSRequirements(): List&amp;lt;String&amp;gt;&lt;/u&gt;&lt;div&gt;&lt;u&gt;+&amp;nbsp;getDOSTSEIRequirements()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+&amp;nbsp;&lt;/span&gt;getEDSP2Requirements()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+&amp;nbsp;getODSP1Requirements()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ &lt;/span&gt;getODSP2Requirements()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ &lt;/span&gt;getCMWSPRequirements()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ &lt;/span&gt;getCHEDRequirements()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ &lt;/span&gt;getTulongDunongRequirements()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ &lt;/span&gt;getTESRequirements()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ &lt;/span&gt;getMercuryRequirements()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ &lt;/span&gt;getGokongweiRequirements()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ &lt;/span&gt;getMegaworldRequirements()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ &lt;/span&gt;getELAPRequirements()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ &lt;/span&gt;getDOSTPrograms()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ &lt;/span&gt;getTulongDunongPrograms()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ &lt;/span&gt;getGokongweiPrograms()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ &lt;/span&gt;getSMPrograms()&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="250" width="280" x="5" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-12" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=30;" value="&lt;div&gt;AcademicScholarship&lt;/div&gt;" vertex="1">
+          <mxGeometry height="258" width="320" x="479" y="321" as="geometry">
+            <mxRectangle height="30" width="170" x="600" y="221" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-13" parent="GbZNqURi1wDdSfNzzCHs-12" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- requiredGWA: double&lt;br&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;- minYearLevel: int&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;- maxYearLevel: int&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;- eligiblePrograms: List&amp;lt;String&amp;gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="320" x="8" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-14" edge="1" parent="GbZNqURi1wDdSfNzzCHs-12" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.3497" y="14.36" as="geometry">
+            <Array as="points" />
+            <mxPoint y="98" as="sourcePoint" />
+            <mxPoint x="320" y="98" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-15" parent="GbZNqURi1wDdSfNzzCHs-12" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="+ AcademicScholarship(scholarshipName: String,&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;requiredGWA:&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;double, minYearLevel: int,&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;maxYearLevel: int, eligiblePrograms:&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;List&amp;lt;String&amp;gt;,&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;requirements:&amp;nbsp;&lt;/span&gt;List&amp;lt;String&amp;gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;)&lt;/span&gt;&lt;div&gt;- setRequireGWA(requiredGWA: double): void&lt;/div&gt;&lt;div&gt;- setMinYearLevel(minYearLevel: int): void&lt;/div&gt;&lt;div&gt;-setMaxYearLevel(maxYearLevel: int): void&lt;br&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;- validateYearLevelRange(): void&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;- isEligibleProgram(studentProgram: String): boolean&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ evaluateEligibility(Student): boolean&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="162" width="312" x="8" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-16" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=30;" value="&lt;div&gt;OFWScholarship&lt;/div&gt;" vertex="1">
+          <mxGeometry height="230" width="320" x="480" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-17" parent="GbZNqURi1wDdSfNzzCHs-16" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- requiredGWA: double&lt;br&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;- minYearLevel: int&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;- maxYearLevel: int&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="320" x="7" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-18" edge="1" parent="GbZNqURi1wDdSfNzzCHs-16" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.3497" y="14.36" as="geometry">
+            <Array as="points" />
+            <mxPoint y="84" as="sourcePoint" />
+            <mxPoint x="320" y="84" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-19" parent="GbZNqURi1wDdSfNzzCHs-16" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="+ OFWScholarship(scholarshipName: String,&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;requiredGWA:&lt;span style=&quot;background-color: transparent;&quot;&gt; double, minYearLevel: int,&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;maxYearLevel: int,&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&amp;nbsp;requirements: &lt;/span&gt;List&amp;lt;String&amp;gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;)&lt;/span&gt;&lt;div&gt;&lt;div&gt;- setRequireGWA(requiredGWA: double): void&lt;/div&gt;&lt;div&gt;- setMinYearLevel(minYearLevel: int): void&lt;/div&gt;&lt;div&gt;-setMaxYearLevel(maxYearLevel: int): void&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;- validateYearLevelRange(): void&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;- isEligibleProgram(String): boolean&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ evaluateEligibility(Student): boolean&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="133.5" width="312" x="7" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-20" edge="1" parent="1" source="GbZNqURi1wDdSfNzzCHs-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.008;entryY=0.553;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;" target="GbZNqURi1wDdSfNzzCHs-8">
+          <mxGeometry relative="1" x="-0.0349" as="geometry">
+            <Array as="points">
+              <mxPoint x="40" y="92.5" />
+              <mxPoint x="40" y="632.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-25" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.6721" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="748" />
+            </Array>
+            <mxPoint x="420" y="747" as="sourcePoint" />
+            <mxPoint x="480" y="748" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-28" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.975;entryY=0.98;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=block;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.85" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="747" />
+              <mxPoint x="810" y="747" />
+              <mxPoint x="810" y="747" />
+            </Array>
+            <mxPoint x="840" y="747" as="sourcePoint" />
+            <mxPoint x="800" y="746.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-30" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.975;entryY=0.98;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=block;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.85" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="451.0000000000002" />
+              <mxPoint x="810" y="451.0000000000002" />
+              <mxPoint x="810" y="451.0000000000002" />
+            </Array>
+            <mxPoint x="840" y="451.0000000000002" as="sourcePoint" />
+            <mxPoint x="800" y="451" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GbZNqURi1wDdSfNzzCHs-31" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;exitX=0.356;exitY=1.077;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.3282" as="geometry">
+            <Array as="points">
+              <mxPoint x="419.6" y="683" />
+              <mxPoint x="420" y="450" />
+              <mxPoint x="480" y="450" />
+            </Array>
+            <mxPoint x="419.64" y="986.31" as="sourcePoint" />
+            <mxPoint x="480" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seekj2DgPlsCHOhJK9V6-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="use" vertex="1">
+          <mxGeometry height="30" width="190" x="400" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="seekj2DgPlsCHOhJK9V6-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="create" vertex="1">
+          <mxGeometry height="30" width="190" x="160" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="seekj2DgPlsCHOhJK9V6-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="use" vertex="1">
+          <mxGeometry height="30" width="190" x="330" y="203" as="geometry" />
+        </mxCell>
+        <mxCell id="seekj2DgPlsCHOhJK9V6-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;rotation=-90;" value="use" vertex="1">
+          <mxGeometry height="30" width="190" x="-43" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="seekj2DgPlsCHOhJK9V6-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="create" vertex="1">
+          <mxGeometry height="30" width="190" x="351" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="seekj2DgPlsCHOhJK9V6-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="create" vertex="1">
+          <mxGeometry height="30" width="190" x="350" y="718" as="geometry" />
+        </mxCell>
+        <mxCell id="seekj2DgPlsCHOhJK9V6-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="create" vertex="1">
+          <mxGeometry height="30" width="190" x="351" y="951" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
