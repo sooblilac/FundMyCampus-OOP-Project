@@ -120,7 +120,7 @@ FundMyCampus serves as a centralized eligibility checker, helping students explo
   </td>
 
 <td>
-<a href="https://github.com/Desiree-T">Desiree C. Tabura</a> is responsible for implementing the core functionalities of FundMyCampus. Responsibilities include writing and maintaining the source code, integrating system features, implementing scholarship evaluation logic, and ensuring the reliability of the application.
+<a href="https://github.com/T-Desiree">Desiree C. Tabura</a> is responsible for implementing the core functionalities of FundMyCampus. Responsibilities include writing and maintaining the source code, integrating system features, implementing scholarship evaluation logic, and ensuring the reliability of the application.
 </td>
 </tr>
 </table>
@@ -250,12 +250,6 @@ java Main
 <h3>Adviser</h3>
 <p>Ms. Fatima Marie P. Agdon, MSCS
 <br>Professor, Object-Oriented Programming</br></p>
-
-<h3>Resources</h3>
-<ul>
-    <li>GeeksforGeeks</li>
-    <li>W3Schools</li>
-</ul>
 
 <br>
 
