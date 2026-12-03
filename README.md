@@ -1,6 +1,6 @@
 
 <h1 align="center">⋆｡°✩ FundMyCampus ✩°｡⋆</h1>
-<h2 align="center">A College Scholarship Eligibility System</h2>
+<h3 align="center">A College Scholarship Eligibility System</h3>
 <p align="center"><strong>OOP101: Object-Oriented Programming • CS2102</strong></p>
 <p align="center">Ma. Ysabelle P. Ferrer • Mary Therese Unica I. Galvez • Desiree C. Tabura</p>
 
@@ -125,8 +125,6 @@ FundMyCampus serves as a centralized eligibility checker, helping students explo
 </tr>
 </table>
 
-<br>
-
 <h3>✧ Team Collaboration ✧</h3>
 <p>Although each member was assigned a primary responsibility, FundMyCampus was developed through collaborative effort. Documentation, system design, testing, debugging, and implementation were shared among all members throughout the project's development.</p>
 
@@ -221,9 +219,9 @@ java Main
 
 <h2>.✦ ݁˖ ── System Preview</h2>
 <div align="center">
-    <img src="screenshots/FundMyCampus 1.png" width="700">
-    <img src="screenshots/FundMyCampus2.png" width="700">
-    <img src="screenshots/FundMyCampus 3.png" width="700">
+    <img src="screenshots/FundMyCampus 1.png" width="200">
+    <img src="screenshots/FundMyCampus2.png" width="200">
+    <img src="screenshots/FundMyCampus 3.png" width="200">
 </div>
 
 <h2>.✦ ݁˖ ── Current Limitations</h2>
