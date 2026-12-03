@@ -129,8 +129,6 @@ FundMyCampus serves as a centralized eligibility checker, helping students explo
 <p>Although each member was assigned a primary responsibility, FundMyCampus was developed through collaborative effort. Documentation, system design, testing, debugging, and implementation were shared among all members throughout the project's development.</p>
 <p><b>Disclaimer:</b> The photo used in this document is for illustrative purposes only and does not represent the actual team members. This is the link to the website where the <a href="https://picrew.me/en/image_maker/173830">character</a> is created.</p>
 
-<p align="center">✦ ───────────────────────── ✦</p>
-
 <h2>.✦ ݁˖ ── Object-Oriented Programming Concepts Applied</h2>
 <h3>₊˚⊹♡ Four Principals of OOP</h3>
 <p><b>✦ Encapsulation:</b> Student and the scholarship classes keep their fields private to protect the applicant's data and the scholarship rules. All changes go through validated public methods, and the constructors call those same setters, so an invalid object can never be created. <code>getScholarshipRequirements()</code> returns a defensive copy so outside code cannot modify the internal list. In <code>AcademicScholarship</code> and <code>OFWScholarship</code>, the setters for the GWA and year-level limits are private, so the limits cannot change after the object is created.
