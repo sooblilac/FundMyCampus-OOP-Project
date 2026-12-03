@@ -1,8 +1,7 @@
 import java.util.ArrayList;
 import java.util.List;
 
-public class SocioeconomicScholarship
-        extends Scholarship {
+public class SocioeconomicScholarship extends Scholarship {
 
     private double requiredGWA;
     private int minYearLevel;

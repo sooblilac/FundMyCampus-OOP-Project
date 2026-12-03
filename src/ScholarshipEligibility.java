@@ -221,8 +221,6 @@ public class ScholarshipEligibility {
            )
        );
 
-       /* Evaluating eligibility */
-
         List<Scholarship> eligibleScholarships = new ArrayList<>();
 
         for (Scholarship scholarship : scholarships) {

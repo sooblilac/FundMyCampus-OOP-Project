@@ -1,20 +1,16 @@
 import java.util.ArrayList;
 import java.util.List;
 
-// parent class of academic, socioeconomic, and ofw scholarships
-
 public abstract class Scholarship {
 
     private String scholarshipName;
     private List<String> scholarshipRequirements;
 
-    // Constructor
     public Scholarship(String scholarshipName, List<String> scholarshipRequirements) {
         setScholarshipName(scholarshipName);
         setScholarshipRequirements(scholarshipRequirements);
     }
 
-    //setters
 
     public void setScholarshipName(String scholarshipName) {
         if (scholarshipName == null || scholarshipName.isBlank()) {
@@ -33,8 +29,6 @@ public abstract class Scholarship {
                 new ArrayList<>(scholarshipRequirements);
     }
 
-    //getters
-
     public String getScholarshipName() {
         return scholarshipName;
     }
@@ -52,8 +46,7 @@ public abstract class Scholarship {
         }
     }
 
-    public abstract boolean evaluateEligibility(
-            Student s);
+    public abstract boolean evaluateEligibility(Student s);
 
     public abstract List<String>
         getQualifications(Student s);

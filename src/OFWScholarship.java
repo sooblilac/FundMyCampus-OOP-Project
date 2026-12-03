@@ -51,8 +51,7 @@ public class OFWScholarship extends Scholarship {
         }
     }
 
-    //getters
-
+    
     public double getRequiredGWA() {
         return requiredGWA;
     }

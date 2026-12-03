@@ -27,7 +27,6 @@ public class AcademicScholarship extends Scholarship {
         this.eligiblePrograms = new ArrayList<>(eligiblePrograms);
     }
 
-   // setters
     private void setRequiredGWA(double requiredGWA) {
         if(requiredGWA < 1.0 || requiredGWA > 5.0) {
             throw new IllegalArgumentException("Required GWA must be between 1.0 and 5.0.");
