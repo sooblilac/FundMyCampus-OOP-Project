@@ -95,27 +95,4 @@ public class AcademicScholarship extends Scholarship {
                 && isEligibleProgram(
                     s.getProgramOfStudy());
     }
-
-
-    @Override
-    public List<String> getQualifications(Student s) {
-        List<String> qualifications = new ArrayList<>();
-
-        if(s.getStudentGWA()<= requiredGWA) {
-            qualifications.add("GWA requirement met.");
-        }
-
-        if(s.getYearLevel() >= minYearLevel && s.getYearLevel() <= maxYearLevel) {
-            qualifications.add("Incoming year level requirement met.");
-        }
-
-        if(s.getDisciplinaryRecord().equalsIgnoreCase("NONE")) {
-            qualifications.add("No disciplinary record.");
-        }
-
-        if(isEligibleProgram(s.getProgramOfStudy())) {
-            qualifications.add("Program of study is eligible.");
-        }
-        return qualifications;
-    }
 }

@@ -524,4 +524,5 @@ public class ScholarshipData {
             "BS Architecture (NU Campuses only)"
         );
     }
+
 }

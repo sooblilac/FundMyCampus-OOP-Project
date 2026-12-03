@@ -1,4 +1,3 @@
-import java.util.ArrayList;
 import java.util.List;
 
 public class OFWScholarship extends Scholarship {
@@ -15,15 +14,11 @@ public class OFWScholarship extends Scholarship {
             List<String> requirements) {
 
         super(scholarshipName, requirements);
-
-        setRequiredGWA(requiredGWA);
-        setMinYearLevel(minYearLevel);
-        setMaxYearLevel(maxYearLevel);
-
-        validateYearLevelRange();
+        this.requiredGWA = requiredGWA;
+        this.minYearLevel = minYearLevel;
+        this.maxYearLevel = maxYearLevel;
     }
 
-    //setters
     private void setRequiredGWA(double requiredGWA) {
         if(requiredGWA < 1.0 || requiredGWA > 5.0) {
             throw new IllegalArgumentException("Required GWA must be between 1.0 and 5.0.");
@@ -51,7 +46,6 @@ public class OFWScholarship extends Scholarship {
         }
     }
 
-    
     public double getRequiredGWA() {
         return requiredGWA;
     }
@@ -75,23 +69,4 @@ public class OFWScholarship extends Scholarship {
                     <= maxYearLevel;
     }
 
-
-    @Override
-    public List<String> getQualifications(Student s) {
-
-        List<String> qualifications = new ArrayList<>();
-
-        if(s.getParentStatus() == 'Y') {
-            qualifications.add("Applicant is an OFW dependent.");
-        }
-
-        if(s.getStudentGWA() <= requiredGWA) {
-            qualifications.add("GWA requirement met.");
-        }
-
-        if(s.getYearLevel() >= minYearLevel && s.getYearLevel() <= maxYearLevel) {
-            qualifications.add("Incoming year level requirement met.");
-        }
-        return qualifications;
-    }
 }

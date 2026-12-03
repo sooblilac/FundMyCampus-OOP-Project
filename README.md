@@ -151,7 +151,7 @@ public class Student {
 
 <p><b>✦ Abstraction:</b> It is applied through the <code>Scholarship</code> class, which serves as the abstract parent class for every different types of scholarships. It holds shared attributes, such as the scholarship name and documentary requirements, and defines abstract methods for evaluating eligibility and retrieving qualifications. The subclasses, <code>AcademicScholarship</code>, <code>OFWScholarship</code>, and <code>SocioeconomicScholarship</code>, implement these methods according to their own eligibility criteria. This allows us to maintain a shared structure while keeping the specific eligibility rules separate, making the system more organized, maintainable, and easier to extend </p>
 
-<p><b>✦ Inheritance:</b> The system utilizes inheritance to create specialized scholarship types that inherit common properties and behaviors from the base <code>Scholarship</code> class. <code>AcademicScholarship</code>, <code>OFWScholarship</code>, and <code>SocioeconomicScholarship</code> are examples of such subclasses.</p>
+<p><b>✦ Inheritance:</b> The system utilizes inheritance to create specialized scholarship types that inherit common attributes and behaviors from the base <code>Scholarship</code> class. <code>AcademicScholarship</code>, <code>OFWScholarship</code>, and <code>SocioeconomicScholarship</code>.are subclasses that extend the functionality of the parent class while reusing its shared features. This approach reduces code duplication, resulting in cleaner, more organized code that is easier to maintain, modify, and scale as the system evolves.</p>
 <p>Example code:</p>
 
 ``` java
@@ -160,7 +160,7 @@ public class AcademicScholarship extends Scholarship {
 }
 ```
 
-<p><b>✦ Polymorphism:</b> The system used Polymorphism to allow different scholarship types to be treated uniformly. Using the the action <code>evaluateEligibility</code> and <code>getQualifications</code>, different scholarship objects can be interacted with through a common interface.</p>
+<p><b>✦ Polymorphism:</b> The system used Polymorphism to allow different scholarship types to be treated uniformly. Using the the method <code>evaluateEligibility</code>, different scholarship objects can be interacted with through a common interface.</p>
 
 
 <h3>₊˚⊹♡ Additional OOP Concepts</h3>
@@ -205,9 +205,7 @@ javac *.java
 java Main
 </pre>
 
-<p><i>Replace <b>Main</b> with the project's actual main class name if necessary.</i></p>
-
-<br></br>
+<p><i>Replace <b>Main</b> with the project's actual main class name if necessary.</i></p><br>
 <p><b>Notes while using the system:</b></p>
 <p>✧ Fill in the information the system asks for. Make sure to enter correct data to avoid mismatching of scholarships. Type your program exactly as it appears in the official program name (e.g. BS Computer Science), since some scholarships only accept specific programs.</p>
 <p>✧ If you type something invalid, the system will tell you what went wrong and ask again. Just re-enter the information.</p>
@@ -218,6 +216,7 @@ java Main
 <h2>.✦ ݁˖ ── System Preview</h2>
 <div align="center">
     <img src="screenshots/FundMyCampus 1.png" width="400">
+    <img src="screenshots/FundMyCampus 2.png" width="400">
     <img src="screenshots/FundMyCampus 3.png" width="400">
 </div>
 

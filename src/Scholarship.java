@@ -25,8 +25,7 @@ public abstract class Scholarship {
         if (scholarshipRequirements == null || scholarshipRequirements.isEmpty()) {
             throw new IllegalArgumentException("Requirements list cannot be empty.");
         }
-        this.scholarshipRequirements =
-                new ArrayList<>(scholarshipRequirements);
+        this.scholarshipRequirements = new ArrayList<>(scholarshipRequirements);
     }
 
     public String getScholarshipName() {
@@ -37,7 +36,6 @@ public abstract class Scholarship {
         return new ArrayList<>(scholarshipRequirements);
     }
 
-
     public void displayRequirements() {
 
         System.out.println("\nRequirements for " + scholarshipName + ":");
@@ -47,9 +45,6 @@ public abstract class Scholarship {
     }
 
     public abstract boolean evaluateEligibility(Student s);
-
-    public abstract List<String>
-        getQualifications(Student s);
 
     @Override
     public String toString() {
