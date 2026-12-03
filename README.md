@@ -199,7 +199,7 @@ public class AcademicScholarship extends Scholarship {
 
 <pre>
 git clone https://github.com/your-username/FundMyCampus.git
-cd FundMyCampus
+cd FundMyCampus/src
 
 javac *.java
 java Main
