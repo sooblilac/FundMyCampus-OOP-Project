@@ -127,14 +127,12 @@ FundMyCampus serves as a centralized eligibility checker, helping students explo
 
 <h3>✧ Team Collaboration ✧</h3>
 <p>Although each member was assigned a primary responsibility, FundMyCampus was developed through collaborative effort. Documentation, system design, testing, debugging, and implementation were shared among all members throughout the project's development.</p>
-
-<br></br>
 <p><b>Disclaimer:</b> The photo used in this document is for illustrative purposes only and does not represent the actual team members. This is the link to the website where the <a href="https://picrew.me/en/image_maker/173830">character</a> is created.</p>
 
 <p align="center">✦ ───────────────────────── ✦</p>
 
 <h2>.✦ ݁˖ ── Object-Oriented Programming Concepts Applied</h2>
-<h3>Four Pillars of OOP</h3>
+<h3>₊˚⊹♡ Four Principals of OOP</h3>
 <p><b>✦ Encapsulation:</b> Student and the scholarship classes keep their fields private to protect the applicant's data and the scholarship rules. All changes go through validated public methods, and the constructors call those same setters, so an invalid object can never be created. <code>getScholarshipRequirements()</code> returns a defensive copy so outside code cannot modify the internal list. In <code>AcademicScholarship</code> and <code>OFWScholarship</code>, the setters for the GWA and year-level limits are private, so the limits cannot change after the object is created.
 </p>
 Example code:
@@ -219,9 +217,8 @@ java Main
 
 <h2>.✦ ݁˖ ── System Preview</h2>
 <div align="center">
-    <img src="screenshots/FundMyCampus 1.png" width="200">
-    <img src="screenshots/FundMyCampus2.png" width="200">
-    <img src="screenshots/FundMyCampus 3.png" width="200">
+    <img src="screenshots/FundMyCampus 1.png" width="400">
+    <img src="screenshots/FundMyCampus 3.png" width="400">
 </div>
 
 <h2>.✦ ݁˖ ── Current Limitations</h2>
